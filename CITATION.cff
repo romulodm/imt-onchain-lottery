@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+title: >-
+  Verificacao deterministica com Incremental
+  Merkle Tree on-chain em loterias descentralizadas
+message: >-
+  Se voce usar este artefato, cite o artigo de referencia e, quando
+  disponivel, o DOI do deposito no Zenodo.
+type: software
+authors:
+  - given-names: Romulo
+    family-names: de Moraes
+    affiliation: Universidade Federal do Rio Grande (FURG)
+    email: demoraes.romulo@furg.br
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO preencher
+  - given-names: Vinicius Garcia
+    family-names: Pinto
+    affiliation: Universidade Federal do Rio Grande (FURG)
+  - given-names: Eder Mateus Nunes
+    family-names: Goncalves
+    affiliation: Universidade Federal do Rio Grande (FURG)
+  - given-names: Roger Kreutz
+    family-names: Immich
+    affiliation: Universidade Federal do Rio Grande do Norte (UFRN)
+  - given-names: Bruno L.
+    family-names: Dalmazo
+    affiliation: Universidade Federal do Rio Grande (FURG)
+license: MIT
+repository-code: "https://github.com/USUARIO/imt-onchain-lottery"   # TODO
+version: 1.0.0
+# doi: "10.5281/zenodo.XXXXXXX"   # TODO apos o deposito no Zenodo
+preferred-citation:
+  type: conference-paper
+  title: >-
+    Verificacao Deterministica com Incremental Merkle Tree On-Chain em
+    Loterias Descentralizadas
+  authors:
+    - given-names: Romulo
+      family-names: de Moraes
+    - given-names: Vinicius Garcia
+      family-names: Pinto
+    - given-names: Eder Mateus Nunes
+      family-names: Goncalves
+    - given-names: Roger Kreutz
+      family-names: Immich
+    - given-names: Bruno L.
+      family-names: Dalmazo
+  collection-title: >-
+    Anais do IV Coloquio em Blockchain e Web Descentralizada (CBlockchain 2026)
+  publisher:
+    name: Sociedade Brasileira de Computacao (SBC)
+  year: 2026
