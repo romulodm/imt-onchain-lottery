@@ -1,0 +1,29 @@
+# Segredos — NUNCA versionar
+.env
+.env.local
+*.pem
+*.key
+
+# Dependências
+node_modules/
+subgraph/*/node_modules/
+
+# Artefatos de build
+cache/
+artifacts/
+typechain/
+typechain-types/
+coverage/
+coverage.json
+subgraph/*/build/
+subgraph/*/generated/
+ignition/deployments/chain-31337/
+
+# Sistema
+.DS_Store
+Thumbs.db
+.qodo/
+
+# diretorio .git corrompido, herdado da reorganizacao do repositorio
+_git_incompleto_apagar/
+figures/*.png
