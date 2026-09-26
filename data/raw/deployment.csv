@@ -1,0 +1,6 @@
+contract,optimizer_runs,deploy_gas,bytecode_bytes
+Lottery,0,3268535,14389
+LotteryIMT,0,4688197,20962
+LotteryArray,0,3265029,13827
+LotteryIndexed,0,3206430,13553
+LotteryMerkle,0,3133040,13208

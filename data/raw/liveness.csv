@@ -1,0 +1,14 @@
+scenario,actor,buyers,gas,final_state
+close_permissionless,terceiro,4,221656,Closed
+commit_permissionless,terceiro,4,97322,Closed
+oracle_delay,oraculo,4,132939,Completed
+oracle_retry_1,terceiro,4,164667,Closed
+oracle_retry_2,terceiro,4,164667,Closed
+enable_refunds,terceiro,4,30686,Refunding
+refund,terceiro,4,128435,Refunding
+double_refund_blocked,invariante,4,1,Refunding
+aliased_refund_blocked,invariante,4,1,Refunding
+claim_during_refunding_blocked,invariante,4,1,Refunding
+refund_after_completed_blocked,invariante,4,1,Completed
+enable_refunds_after_completed_blocked,invariante,4,1,Completed
+claim_by_third_party,terceiro,4,145271,Completed

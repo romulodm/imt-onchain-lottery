@@ -1,0 +1,7 @@
+structure,n,insert_gas_mean,proof_gas,state,measurement,config
+IMT D=32 (este trabalho),64,38953,87364,O(D) branches,medido,0.8.28 / otimizador desligado
+cadeia de hash,64,36486,103650,1 slot,medido,0.8.28 / otimizador desligado
+IMT D=32 (este trabalho),4096,36916,87376,O(D) branches,medido,0.8.28 / otimizador desligado
+cadeia de hash,4096,35983,5248950,1 slot,medido,0.8.28 / otimizador desligado
+Tornado Cash MerkleTreeWithHistory (D=20),~,~,~,O(D) filledSubtrees,publicado,ver nota da tabela
+Semaphore IncrementalBinaryTree (D=20),~,~,~,O(D),publicado,ver nota da tabela

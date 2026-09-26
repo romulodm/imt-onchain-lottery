@@ -1,0 +1,7 @@
+operation,recipients,gas
+deploy,64,1813130
+register_mean,64,49754
+register_median,64,47392
+register_p99,64,95994
+register_max,64,95994
+claim,64,149434
