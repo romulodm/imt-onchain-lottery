@@ -1,0 +1,45 @@
+{
+  "name": "imt-onchain-lottery",
+  "version": "1.0.0",
+  "description": "Verificacao deterministica com Incremental Merkle Tree on-chain em loterias descentralizadas. Artefato de pesquisa reproduzivel.",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test test/unit/Lottery.test.js test/unit/LotteryFactory.test.js test/unit/LotteryMerkle.test.js test/unit/LotteryMerkleFactory.test.js test/unit/LotteryIMT.test.js test/unit/AirdropIMT.test.js",
+    "test:all": "npm test && npm run bench:all",
+    "bench:tickets": "hardhat test test/benchmarks/Benchmark.test.js",
+    "bench:buyers": "hardhat test test/benchmarks/BenchmarkBuyers.js",
+    "bench:structures": "hardhat test test/benchmarks/LotteryStructuresComparasion.test.js test/benchmarks/LotteryStructuresComparasionExtended.test.js",
+    "bench:perf": "hardhat test test/benchmarks/LotteryPerformance.test.js",
+    "bench:all": "npm run bench:tickets && npm run bench:buyers",
+    "exp:optimizer": "node experiments/scripts/e02-optimizer.js",
+    "exp:depth": "hardhat run experiments/scripts/e03-depth.js",
+    "exp:deploy": "hardhat run experiments/scripts/e04-deployment.js",
+    "exp:amortized": "hardhat run experiments/scripts/e05-amortized.js",
+    "exp:audit": "hardhat run experiments/scripts/e06-audit.js",
+    "exp:liveness": "hardhat run experiments/scripts/e07-liveness.js",
+    "exp:accumulators": "hardhat run experiments/scripts/e08-accumulators.js",
+    "exp:economics": "node experiments/scripts/e09-economics.js",
+    "exp:airdrop": "hardhat run experiments/scripts/e10-airdrop.js",
+    "exp:all": "npm run exp:depth && npm run exp:deploy && npm run exp:amortized && npm run exp:audit && npm run exp:liveness && npm run exp:accumulators && npm run exp:airdrop && npm run exp:economics",
+    "figures": "python figures/src/build_figures.py",
+    "deploy": "hardhat run ./scripts/deploy.js",
+    "verify": "node scripts/verify.js"
+  },
+  "devDependencies": {
+    "@chainlink/contracts": "1.4.0",
+    "@nomicfoundation/hardhat-toolbox": "^6.0.0",
+    "@openzeppelin/contracts": "^5.4.0",
+    "hardhat": "^2.25.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "hardhat-gas-reporter": "^2.3.0",
+    "keccak256": "^1.0.6",
+    "merkletreejs": "^0.5.2"
+  }
+}
