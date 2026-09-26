@@ -1,0 +1,108 @@
+# Definindo o evento LotteryCreated para registrar uma loteria criada
+type LotteryCreated @entity(immutable: true) {
+  id: Bytes!
+  lottery: Bytes!         # Endereço do contrato da loteria
+  index: BigInt!          # Índice da loteria
+  blockNumber: BigInt!    # Número do bloco onde o evento foi emitido
+  blockTimestamp: BigInt! # Timestamp do bloco
+  transactionHash: Bytes! # Hash da transação
+}
+
+# Evento de quando a Merkle root é comprometida
+type MerkleRootCommitted @entity(immutable: true) {
+  id: Bytes!
+  merkleRoot: Bytes!      # Bytes32 do Merkle Root
+  blockNumber: BigInt!
+  blockTimestamp: BigInt!
+  transactionHash: Bytes!
+  contractAddress: Bytes!
+}
+
+# Evento quando o VRF entrega o número aleatório
+type RandomFulfilled @entity(immutable: true) {
+  id: Bytes!
+  randomWord: BigInt!     # Palavra aleatória (resultado do VRF)
+  winnerIndex: BigInt!    # Índice do vencedor
+  blockNumber: BigInt!
+  blockTimestamp: BigInt!
+  transactionHash: Bytes!
+  contractAddress: Bytes!
+}
+
+# Evento quando o VRF foi solicitado
+type RandomRequested @entity(immutable: true) {
+  id: Bytes!
+  requestId: BigInt!      # ID do request VRF
+  blockNumber: BigInt!
+  blockTimestamp: BigInt!
+  transactionHash: Bytes!
+  contractAddress: Bytes!
+}
+
+# Evento quando os bilhetes são comprados
+type TicketsPurchased @entity(immutable: true) {
+  id: Bytes!
+  buyer: Bytes!              # Endereço do comprador
+  startIndex: BigInt!        # Índice de início dos tickets
+  ticketCount: BigInt!       # Quantidade de tickets comprados
+  totalTicketsAfter: BigInt! # Total de tickets vendidos após a compra
+  blockNumber: BigInt!
+  blockTimestamp: BigInt!
+  transactionHash: Bytes!
+  contractAddress: Bytes!
+}
+
+# Evento quando o prêmio é reivindicado pelo vencedor
+type WinnerClaimed @entity(immutable: true) {
+  id: Bytes!
+  winner: Bytes!            # Endereço do vencedor
+  amount: BigInt!           # Valor do prêmio
+  blockNumber: BigInt!
+  blockTimestamp: BigInt!
+  transactionHash: Bytes!
+  contractAddress: Bytes!
+}
+
+# Entidade para registrar compras de tickets
+type TicketPurchase @entity(immutable: true) {
+  id: Bytes!
+  buyer: Bytes!
+  startIndex: BigInt!
+  ticketCount: BigInt!
+  totalTicketsAfter: BigInt!
+  blockNumber: BigInt!
+  blockTimestamp: BigInt!
+  transactionHash: Bytes!
+  contractAddress: Bytes!
+}
+
+# Entidade para registrar o vencedor
+type Winner @entity(immutable: true) {
+  id: Bytes!
+  winner: Bytes!
+  amount: BigInt!
+  blockNumber: BigInt!
+  blockTimestamp: BigInt!
+  transactionHash: Bytes!
+  contractAddress: Bytes!
+}
+
+# Evento de transferência de propriedade
+type OwnershipTransferred @entity(immutable: true) {
+  id: Bytes!
+  previousOwner: Bytes!         # Endereço do antigo proprietário
+  newOwner: Bytes!              # Endereço do novo proprietário
+  blockNumber: BigInt!
+  blockTimestamp: BigInt!
+  transactionHash: Bytes!
+  contractAddress: Bytes!
+}
+
+# Evento de fechamento de loteria
+type LotteryClosed @entity(immutable: true) {
+  id: Bytes!
+  blockNumber: BigInt!
+  blockTimestamp: BigInt!
+  transactionHash: Bytes!
+  contractAddress: Bytes!
+}

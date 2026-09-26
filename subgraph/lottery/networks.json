@@ -1,0 +1,8 @@
+{
+  "sepolia": {
+    "LotteryFactory": {
+      "address": "0x1F068CBE33AF8320d378727982973E6CBA408919",
+      "startBlock": 9696575
+    }
+  }
+}
