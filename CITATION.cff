@@ -1,37 +1,39 @@
 cff-version: 1.2.0
 title: >-
-  Verificacao deterministica com Incremental
+  Verificação determinística com Incremental
   Merkle Tree on-chain em loterias descentralizadas
 message: >-
-  Se voce usar este artefato, cite o artigo de referencia e, quando
-  disponivel, o DOI do deposito no Zenodo.
+  Se você usar este artefato, cite o artigo de referência.
 type: software
 authors:
   - given-names: Romulo
     family-names: de Moraes
     affiliation: Universidade Federal do Rio Grande (FURG)
     email: demoraes.romulo@furg.br
-    # orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO preencher
+    orcid: "https://orcid.org/0009-0007-4003-5653"
   - given-names: Vinicius Garcia
     family-names: Pinto
     affiliation: Universidade Federal do Rio Grande (FURG)
+    orcid: "https://orcid.org/0000-0002-6845-9358"
   - given-names: Eder Mateus Nunes
-    family-names: Goncalves
+    family-names: Gonçalves
     affiliation: Universidade Federal do Rio Grande (FURG)
+    orcid: "https://orcid.org/0000-0001-9159-2264"
   - given-names: Roger Kreutz
     family-names: Immich
     affiliation: Universidade Federal do Rio Grande do Norte (UFRN)
+    orcid: "https://orcid.org/0000-0003-2483-6382"
   - given-names: Bruno L.
     family-names: Dalmazo
     affiliation: Universidade Federal do Rio Grande (FURG)
+    orcid: "https://orcid.org/0000-0002-6996-7602"
 license: MIT
-repository-code: "https://github.com/USUARIO/imt-onchain-lottery"   # TODO
+repository-code: "https://github.com/romulodm/imt-onchain-lottery"
 version: 1.0.0
-# doi: "10.5281/zenodo.XXXXXXX"   # TODO apos o deposito no Zenodo
 preferred-citation:
   type: conference-paper
   title: >-
-    Verificacao Deterministica com Incremental Merkle Tree On-Chain em
+    Verificação Determinística com Incremental Merkle Tree On-Chain em
     Loterias Descentralizadas
   authors:
     - given-names: Romulo
@@ -39,13 +41,16 @@ preferred-citation:
     - given-names: Vinicius Garcia
       family-names: Pinto
     - given-names: Eder Mateus Nunes
-      family-names: Goncalves
+      family-names: Gonçalves
     - given-names: Roger Kreutz
       family-names: Immich
     - given-names: Bruno L.
       family-names: Dalmazo
   collection-title: >-
-    Anais do IV Coloquio em Blockchain e Web Descentralizada (CBlockchain 2026)
+    Anais do IV Colóquio em Blockchain e Web Descentralizada (CBlockchain 2026)
   publisher:
-    name: Sociedade Brasileira de Computacao (SBC)
+    name: Sociedade Brasileira de Computação (SBC)
   year: 2026
+  start: 65
+  end: 70
+  doi: 10.5753/cblockchain.2026.23185
